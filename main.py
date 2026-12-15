@@ -1,8 +1,8 @@
 from pathlib import Path
 
-OPENING_CLAUSE = "Sorry I missed the 9 AM call: my calendar said 9 PM"
-CLOSING_CLAUSE = "and I was confidently preparing for a meeting 12 hours away."
-ENTRY_TEXT = ", ".join((OPENING_CLAUSE, CLOSING_CLAUSE))
+CALENDAR_MIXUP = "Sorry I missed the 9 AM call: my calendar said 9 PM"
+CONFIDENT_PREP = "and I was confidently preparing for a meeting 12 hours away."
+ENTRY_TEXT = ", ".join((CALENDAR_MIXUP, CONFIDENT_PREP))
 OUTPUT_PATH = Path("/output/entry.txt")
 
 
